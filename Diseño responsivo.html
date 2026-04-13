@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Responsivo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #71e7eb;
+            color: white;
+            padding: 15px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 400px;
+            margin-top: 10px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Menos de 600px (celular) */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 900px) {
+            body {
+                background-color: rgb(126, 208, 247);
+            }
+        }
+
+        @media (min-width: 901px) {
+            body {
+                background-color: rgb(255, 255, 255);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Diseño Responsivo</h1>
+    </header>
+
+    <section>
+
+        <h2>1. ¿En qué consiste el Diseño Responsive y qué importancia tiene?</h2>
+        <p>
+            El Diseño Web Responsive (RWD) consiste en crear sitios web que se adaptan automáticamente a cualquier
+            tamaño de pantalla y dispositivo (computadoras de escritorio, tabletas, teléfonos inteligentes). Esto se
+            logra mediante el uso de diseños fluidos, imágenes flexibles y consultas de medios (media queries).
+            Su importancia es crucial hoy en día, ya que la mayoría de los usuarios navegan desde dispositivos móviles.
+            Un diseño responsive asegura una experiencia de usuario óptima, mejorando la legibilidad, la navegación y la
+            interacción. Para un portal como el de estudiantes del Politécnico Mayor, es fundamental que sea responsive
+            para que los alumnos puedan acceder fácilmente a información académica desde cualquier dispositivo.
+        </p>
+
+        <h2>2. ¿Qué es Media Queries?</h2>
+        <p>
+            Las Media Queries son una característica de CSS3 que permite aplicar estilos CSS de forma condicional,
+            basándose en las características del dispositivo o del viewport (como el ancho, alto, orientación o
+            resolución de la pantalla). Son la herramienta principal para implementar el diseño responsive.
+        </p>
+
+        <h2>3. ¿Cómo se aplica Media Queries?</h2>
+        <p>
+            Se aplican utilizando la regla @media en CSS. Permiten definir bloques de estilos
+            que solo se activan si se cumplen ciertas condiciones. Por ejemplopara adaptar el diseño
+            de la página de estudiantes del Politécnico Mayor a pantallas de menos de 768 píxeles
+            de ancho, se usaría algo como: :
+        </p>
+
+        <pre>
+@media screen and (max-width: 768px) {
+  .menu-principal {
+    /* Ocultar menú */
+  }
+}
+</pre>
+
+        <h2>4.Instale la extencion de Google Responsive viewer
+            y verifique si los siguientes enlaces tienen diseño responsivo</h2>
+        <p>
+            Se utilizó la extensión Responsive Viewer para verificar si las siguientes páginas
+            tienen diseño adaptable:
+        </p>
+        <ul>
+            <li>www.Ieeltriunfosantateresa.edu.co</li>
+            <li>www.Google.com</li>
+            <li>sena.edu.co</li>
+        </ul>
+        <p><b>Aquí va la captura:</b></p>
+        <img src="d:\Pictures\sena2.png alt=" Captura">
+        <img src="d:\Pictures\sena 1.png" alt="">
+        <img src="d:\Pictures\sena.png" alt="">
+        <img src="d:\Pictures\sena4.png" alt="">
+
+        <br>
+        <img src="d:\Pictures\teresa.png" alt="">
+        <img src="d:\Pictures\manuel.png" alt="">
+        <img src="d:\Pictures\teresa 3.png" alt="">
+        <br />
+
+        <br>
+        <img src="d:\Pictures\google.png" alt="">
+        <img src="d:\Pictures\google.png" alt="">
+        <img src="d:\Pictures\google.png" alt="">
+        <br />
+        <h2>5. ¿Qué es el Viewport?</h2>
+        <p>
+            El Viewport es el área visible de una página web en la ventana del navegador o la pantalla del dispositivo.
+            Es la "ventana" a través de la cual el usuario ve el contenidoEn dispositivos móviles,
+            a menudo el viewport se ajusta para mostrar la página completa, incluso si esto significa
+            que el contenido se ve más pequeño inicialmente.
+        </p>
+
+        <h2>6. ¿Cómo se controla el viewport?</h2>
+        <p>
+            El control principal del viewport se realiza a través de la etiqueta &lt;meta name="viewport"&gt; en el
+            encabezado del documento HTML. Esta etiqueta le indica al navegador cómo debe escalar y dimensionar la
+            página para que se ajuste correctamente al dispositivo.
+        </p>
+
+        <h2>7. ¿Cuáles son las Metaetiquetas HTML comunes para el viewport?</h2>
+        <p>
+            &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+            <br>
+            width=device-width: Asegura que el ancho del viewport coincida con el ancho del dispositivo.
+            <br />
+
+            <br> initial-scale=1.0: Establece el nivel de zoom inicial a 1:1, sin escalado.
+            <br />
+
+        </p>
+
+        <h2>8. ¿Cuáles son las Propiedades CSS para el viewport?</h2>
+        <p>
+            CSS no tiene propiedades que "controlen" el viewport directamente, pero sí proporciona unidades relativas
+            al viewport que son fundamentales para el diseño responsive:
+            <br>
+            vw (viewport width): 1% del ancho del viewport. <br />
+            <br>vh (viewport height): 1% de la altura del viewport. <br />
+
+            <br> vmin: 1% del menor entre el ancho y el alto del viewport. <br />
+            <br> vmax: 1% del mayor entre el ancho y el alto del viewport. <br />
+            <br />
+
+
+        </p>
+
+        <h2>9. ¿Cuáles son los tipos de unidades relativas en CSS?</h2>
+        <p>
+            Además de las unidades relativas al viewport (vw, vh, etc.),
+            existen otras muy importantes:
+            <br> em: Relativa al tamaño de fuente del elemento padre.<br />
+            rem (root em): Relativa al tamaño de fuente del elemento raíz (<html>).<br>
+            % (porcentaje): Relativa al tamaño del elemento contenedor.<br>
+        </p>
+
+        <h2>10. ¿Qué es el SEO?</h2>
+        <p>
+            SEO (Search Engine Optimization) es el conjunto de técnicas para mejorar la visibilidad de un sitio web en
+            buscadores como Google. Permite que una página aparezca en mejores posiciones y sea más fácil de encontrar
+            por los usuarios buscan términos relacionados con su contenido. Para la página de estudiantes del
+            Politécnico
+            Mayor (politecnicomayor.edu.co/estudiantes/),un buen SEO es esencial para que los estudiantes actuales
+            y potenciales la encuentren fácilmente al buscar información sobre programas, matrículas,
+            o acceso a plataformas virtuales.
+
+
+        </p>
+
+        <h2>11. Ejemplo de página web</h2>
+        <h3>Mi página sobre: La danza urbana </h3>
+        <p>
+            La danza urbana es un término amplio
+            que engloba diversos estilos de baile originados y desarrollados
+            en entornos urbanos. Estos estilos, como el Hip Hop, Breaking, Popping, Locking, House Dance,
+            entre otros, son una expresión de la cultura callejera, la música y la creatividad.
+            Se caracterizan por su energía, conexión con el ritmo, improvisación y a menudo,
+            por ser una forma de contar historias, expresar emociones y construir comunidad.Considerando
+
+        </p>
+        <img src="d:\Pictures\f031a192aa38dd5e1f0fd82d7923c7f5.jpg" alt="Dance">
+
+    </section>
+
+</body>
+
+</html>
